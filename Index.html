@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingrese Cuenta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #dce6f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background-color: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      width: 500px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      font-size: 18px;
+      margin: 20px 0 10px;
+      font-weight: bold;
+    }
+
+    .input-group {
+      display: flex;
+      align-items: center;
+      background-color: #b9ccdb;
+      border-radius: 20px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+    }
+
+    .input-group i {
+      font-size: 20px;
+      margin-right: 10px;
+    }
+
+    .input-group input {
+      border: none;
+      background: transparent;
+      outline: none;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+
+    .button {
+      background-color: #6ec1ff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .button:hover {
+      background-color: #58b1f0;
+    }
+
+    small {
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>INGRESE CUENTA</h1>
+
+    <label for="correo">CORREO</label>
+    <div class="input-group">
+      <i class="fas fa-user-plus"></i>
+      <input type="email" id="correo" placeholder="ingrese correo">
+    </div>
+
+    <label for="contrasena">CONTRASEÑA</label>
+    <div class="input-group">
+      <i class="fas fa-key"></i>
+      <input type="password" id="contrasena" placeholder="ingrese min. 9 caracteres">
+    </div>
+
+    <div class="button-group">
+      <button class="button">Atras</button>
+      <button class="button">Aceptar</button>
+    </div>
+  </div>
+</body>
+</html>
